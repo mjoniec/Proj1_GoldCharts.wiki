@@ -10,7 +10,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **Fallback Currency API** - If a request to a database fails, fallback service provides data from generator class. 
 
-1. **Polly **- library used to provide fallback behavior as a resilience policy to http request pipeline in Metal API. No other policies like timeout, circut-breaker or retry were used in solution so far. 
+1. **Polly** - library used to provide fallback behavior as a resilience policy to http request pipeline in Metal API. No other policies like timeout, circut-breaker or retry were used in solution so far. 
 
 1. **Code First** approach used in creating DB. Tables schema taken from model not used in main business flow (empty classes only deriving from readModel but still a separation). Idea aligned with DDD, as model primary goal was to satisfy APIs needs. 
 
