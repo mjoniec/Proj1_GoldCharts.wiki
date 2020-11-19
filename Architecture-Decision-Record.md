@@ -2,7 +2,7 @@ ADR - Architecture Decision Record
 
 No document structure or versioning by date for decisions history. Just a flat list to ctrl+f search through. 
 
-1. 3 APIs and 3 projects, 1 for metal data, 1 for currency data, 1 for meshing metal and currency data together to match request 
+1. **3 APIs** and 3 projects, 1 for metal data, 1 for currency data, 1 for meshing metal and currency data together to match request 
 
 1. **Fallback **- idea used for alternate behavior in case of primary flow failure
 
@@ -14,7 +14,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **Code First** approach used in creating DB. Tables schema taken from model not used in main business flow (empty classes only deriving from readModel but still a separation). Idea aligned with DDD, as model primary goal was to satisfy APIs needs. 
 
-1. CQRS - read-only feature providing APIs. DB tables for Currency populated by a CurrencyDatabaseGenerator project, separate to main business flow, common classes in a separate lib project. No write for Metal data. So read is for end user, write only for admins if present at all. 
+1. **CQRS **- read-only feature providing APIs. DB tables for Currency populated by a CurrencyDatabaseGenerator project, separate to main business flow, common classes in a separate lib project. No write for Metal data. So read is for end user, write only for admins if present at all. 
 
 1. **Layer architecture** within metal and currency projects. Services for processing data needed. Repositories or providers to get data. Controllers to handle http in/out operations. 
 
