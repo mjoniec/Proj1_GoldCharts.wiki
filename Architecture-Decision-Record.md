@@ -4,7 +4,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **3 APIs** and 3 projects, 1 for metal data, 1 for currency data, 1 for meshing metal and currency data together to match request 
 
-1. **Fallback **- idea used for alternate behavior in case of primary flow failure
+1. **Fallback** - idea used for alternate behavior in case of primary flow failure
 
 1. **Fallback Metal API** - If a request to external api data source is unsuccessfull, fallback service reads data from static json attached to project. 
 
