@@ -4,13 +4,9 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **3 APIs** and 3 projects, 1 for metal data, 1 for currency data, 1 for meshing metal and currency data together to match request 
 
-1. **Fallback** - idea used for alternate behavior in case of primary flow failure
-
-1. **Fallback Metal API** - If a request to external api data source is unsuccessfull, fallback service reads data from static json attached to project. 
+1. **Fallback Resilience Policy** used in **Metal API** for **httpClient** calling external data provider. **Polly** - library used to add fallback behavior to http request pipeline. No other policies like timeout, circut-breaker or retry were used in solution so far. If a request fails, static json attached to project is used as a source. Both providers (api and fallback) implement the same interface.
 
 1. **Fallback Currency API** - If a request to a database fails, fallback service provides data from generator class. 
-
-1. **Polly** - library used to provide fallback behavior as a resilience policy to http request pipeline in Metal API. No other policies like timeout, circut-breaker or retry were used in solution so far. 
 
 1. **Code First** approach used in creating DB. Tables schema taken from model not used in main business flow (empty classes only deriving from readModel but still a separation). Idea aligned with DDD, as model primary goal was to satisfy APIs needs. 
 
