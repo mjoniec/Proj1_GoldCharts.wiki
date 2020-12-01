@@ -16,6 +16,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **Pipes and Filters architecture** within Gldcharts API. Metal and Curency data needs to be filled with missing dates to have common timeline. Data needs to be meshed together if for egzample gold prices are given is USD by default. During processing each operation may be layered or not as a filter, together forming dynamic pipe from request to result. 
 
+1. **IServiceProvider** injected in constructors in various controllers and services. Used to determine what implementation of data provider / repository (actual or fallback) is to be instantiated. 
 
 (TODO) Services would be needed between repo/providers and API. For metals API not having to call to external api per each request. Singleton life scope plus reload previously loaded data. If current day is not present then update. Filter for specific from and to dates. Testable layer. 
 Sateless. Nie singletor tylko per request jak sie nazywa??
