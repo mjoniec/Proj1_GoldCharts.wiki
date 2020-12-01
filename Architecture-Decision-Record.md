@@ -18,6 +18,8 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **IServiceProvider** injected in constructors in various controllers and services. Used to retrieve what implementation of data provider/repository (actual or fallback) is to be instantiated (from ones registered in **IServiceCollection**). Services names in appsetting.json. No more advanced solution like IEnumerable with implementation types needed here. 
 
+1. Database used by 2 projects: Generator and Currency API. Common logic extracted to separate project **CurrencyDataProvider** (probably should get renamed).  
+
 (TODO) Services would be needed between repo/providers and API. For metals API not having to call to external api per each request. Singleton life scope plus reload previously loaded data. If current day is not present then update. Filter for specific from and to dates. Testable layer. 
 Sateless. Nie singletor tylko per request jak sie nazywa??
 
