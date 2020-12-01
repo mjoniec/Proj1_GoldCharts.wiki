@@ -12,7 +12,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **CQRS**- read-only feature providing APIs. DB tables for Currency populated by a CurrencyDatabaseGenerator project, separate to main business flow, common classes in a separate lib project. No write for Metal data. So read is for end user, write only for admins if present at all. 
 
-1. **Layer architecture** within metal and currency projects. Services for processing data needed. Repositories or providers to get data. Controllers to handle http in/out operations. 
+1. **Layer architecture** within currency project. Controller - Service - Repository. Service needed for determining if data is to be obtained from repository or fallback. 
 
 1. **Pipes and Filters architecture** within Gldcharts API. Metal and Curency data needs to be filled with missing dates to have common timeline. Data needs to be meshed together if for egzample gold prices are given is USD by default. During processing each operation may be layered or not as a filter, together forming dynamic pipe from request to result. 
 
