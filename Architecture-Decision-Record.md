@@ -14,7 +14,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **Layer architecture** within currency project. Controller - Service - Repository. Service needed for determining if data is to be obtained from repository or fallback. 
 
-1. **Pipes and Filters architecture** within Gldcharts API. Metal and Curency data needs to be filled with missing dates to have common timeline. Data needs to be meshed together if for egzample gold prices are given is USD by default. During processing each operation may be layered or not as a filter, together forming dynamic pipe from request to result. 
+1. **Pipes and Filters architecture** within Gldcharts API. Metal and Curency data needs to be processed and meshed together to match request. For example silver prices are provided by metal api only in USD and user requested EUR, moreover both metal and currency sources have no common timeline. Each operation type on data is performed by a specialized filter, each implementing the same interface and returning the same model. Filters execution order is determined by the pipe. 
 
 1. **IServiceProvider** injected in constructors in various controllers and services. Used to retrieve what implementation of data provider/repository (actual or fallback) is to be instantiated (from ones registered in **IServiceCollection**). Services names in appsetting.json. No more advanced solution like IEnumerable with implementation types needed here. 
 
