@@ -20,8 +20,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. Database used by 2 projects: Generator and Currency API. Common logic extracted to separate project **CurrencyDataProvider** (probably should get renamed).  
 
-(TODO) Services would be needed between repo/providers and API. For metals API not having to call to external api per each request. Singleton life scope plus reload previously loaded data. If current day is not present then update. Filter for specific from and to dates. Testable layer. 
-Sateless. Nie singletor tylko per request jak sie nazywa??
+
 
 
 
