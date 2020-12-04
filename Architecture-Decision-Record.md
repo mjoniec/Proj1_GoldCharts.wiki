@@ -24,7 +24,9 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **Read Model** - library used only by project for getting data through apis. 
 
+1. **Options Pattern** and hierarchical configuration used for goldcharts and metal APIs. Not applied in Currencies API - options Class would have to be in Database Common Library, separated from appsettings.json in api. 
 
+1. Database generator and read repository have each own sql connection string typed in. (TODO: dev prod switch for db generator command line project)
 
 
 
