@@ -8,7 +8,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **Fallback Currency API** - If a request to a database fails, fallback service provides data from generator class. 
 
-1. **Code First** approach used in creating DB. Tables schema taken from model not used in main business flow (empty classes only deriving from readModel but still a separation). Idea aligned with DDD, as model primary goal was to satisfy APIs needs. 
+1. **Code First** approach used in creating Database. Tables schema taken from model not used in main business flow (empty classes only deriving from readModel but still a separation). Idea aligned with DDD, as model primary goal was to satisfy APIs needs. 
 
 1. **CQRS** - APIs provide read-only features. DB tables for Currency populated by a CurrencyDatabaseGenerator project, separate to main business flow, common classes in a separate lib project. No write for Metal data. So read is for end user, write only for admins if present at all. 
 
