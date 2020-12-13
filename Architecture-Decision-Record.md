@@ -20,7 +20,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. Database used by 2 projects: Generator and Currency API. Common logic extracted to separate project **CurrencyDataProvider** (probably should get renamed).  
 
-1. **Common Model** - library referenced by multiple projects - apis, database setup, read model. It contains enums and base models used throughout application. 
+1. **Common Model** - library referenced by multiple projects - apis, database setup, read model. It contains enums and base models used throughout application. Considering packing and referencing as a **Nuget**
 
 1. **Read Model** - library used only by project for getting data through apis. 
 
