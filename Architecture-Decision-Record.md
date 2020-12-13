@@ -28,5 +28,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. Not in config or pattern: Database generator and read repository have each own sql connection string typed in. (TODO: dev prod switch for db generator command line project). Guandl json deserializer internals. Fallback files paths. 
 
-1. BuildServiceProvider used to discover htp fallback implementation. Refactor to DI services parameter in Configure. 
+1. BuildServiceProvider used to discover http fallback implementation. Refactor to DI services parameter in Configure. 
+
+1. **Scoped lifetime** for requests used throughout application.
 
