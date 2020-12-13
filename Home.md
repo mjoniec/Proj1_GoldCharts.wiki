@@ -7,3 +7,4 @@ Welcome to the GoldCharts wiki!
 * Backend - APIs done and deployed on production
 * Database done, not deployed to production (fallback used)
 * Documentation - Architecture Diagrams - partially done. Separate wiki page. C4 and draw io used. Mapped scopes from C1 to C3. C4 todo. Model, code and deployment - todo. Planning to use UML. 
+* Documentation - Architecture Decision record (ADR) on separate page. Highlights some important decisions and concepts made in solution. 
