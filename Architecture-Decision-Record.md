@@ -40,3 +40,6 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **MetalCurrencyCombined** model created to pass as input output in each filter in goldcharts pipe. 
 
+1. **SOA** vs **Micro SOA**. Solution is partially Micro SOA. Each API is separately deployable and versionable. Fallbacks existrs for metal and currency APIs. However there is no fallback main GoldCharts API. If one of dependent APIs is down no resilience policy will get triggered while processing request in pipe. 
+
+1. **Interfaces** used for each service, repository and any other component type. Provides testability, follows SOLID, and derives the same life scope as request. Requires injecting service provider (or equivalent solution) in constructors, as multiple implementations not supported natively.  
