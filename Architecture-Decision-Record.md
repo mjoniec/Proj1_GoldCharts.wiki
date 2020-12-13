@@ -38,3 +38,5 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **Scoped lifetime** for requests used throughout application.
 
+1. **MetalCurrencyCombined** model created to pass as input output in each filter in goldcharts pipe. 
+
