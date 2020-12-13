@@ -32,7 +32,7 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. Fallback **files paths** not in any config as used in one place only.
 
-1. **Guandl** json deserializer internals enclosed within related folder.  
+1. **Guandl** json deserializer internal rules enclosed within related model folder in Metal API.
 
 1. BuildServiceProvider used to discover http fallback implementation. Refactor to DI services parameter in Configure. 
 
