@@ -1,3 +1,5 @@
+Git wiki does not display these diagrams well...
+
 ![C1](https://user-images.githubusercontent.com/29787986/102156627-37543900-3e7e-11eb-9058-6a0dd2bd34a5.png)
 
 ***
