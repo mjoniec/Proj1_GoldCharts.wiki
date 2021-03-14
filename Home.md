@@ -1,6 +1,6 @@
 ## Application for providing precious **metals prices** and **currencies exchange rates**. 
 
-Azure, ASP .NET Core, Angular, echarts, MSSQL, Entity Framework, Code Firs, Layer architecture, Pipes and Filters architecure, Http Resilience policies with Polly, SOA, Micro SOA, DDD
+Azure, ASP .NET Core, Angular, ECharts, MSSQL, Entity Framework, Code Firs, Layer architecture, Pipes and Filters architecure, Http Resilience policies with Polly, SOA, Micro SOA, DDD
 
 * **How to run** - see readme
 * **Frontend** - UI client for APIs, hosted on Azure
