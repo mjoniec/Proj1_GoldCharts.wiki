@@ -19,6 +19,3 @@
 - **Database** - currencies, localhost only, not deployed to production (only fallback data used)
 - **Diagrams** - C4 model and draw.io
 - **ADR** - Highlights some important decisions and concepts made in solution
-
-
-Data source for metals prices: https://www.quandl.com/api/v3/datasets/LBMA/SILVER.json
