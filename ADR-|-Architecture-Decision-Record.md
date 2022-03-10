@@ -44,4 +44,6 @@ No document structure or versioning by date for decisions history. Just a flat l
 
 1. **Interfaces** used for each service, repository and any other component type. Provides testability, follows SOLID, and derives the same life scope as request. Requires injecting service provider (or equivalent solution) in constructors, as multiple implementations not supported natively.  
 
-1. UI template used https://xieziyu.github.io/ngx-echarts/
+1. UI template used: https://xieziyu.github.io/ngx-echarts/
+
+1. Data source for metals prices: https://www.quandl.com/api/v3/datasets/LBMA/SILVER.json
