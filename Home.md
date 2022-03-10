@@ -1,14 +1,15 @@
-## Application for providing precious **metals prices** and **currencies exchange rates**. 
+#### Application for displaying precious **metals prices** and **currencies exchange rates**, and combining the two. 
 
 - SOA - each business value in separate runnable projects
+- Layer architecture, Pipes and Filters architecure, Http Resilience policies with Polly
+
 - Http Rest Apis
 - ASP .NET Core, Azure
 - Angular, ECharts, 
 - MSSQL, Entity Framework, Code Firs, 
-- Layer architecture, Pipes and Filters architecure, Http Resilience policies with Polly
 
-* **How to run** - see readme
-* **Frontend** - UI client for APIs, hosted on Azure
-* **Backend** - 3 APIs, hosted on Azure
-* **Database** localhost only, not deployed to production (fallback used)
-* **Documentation** - Architecture **Diagrams** - partially done. Separate wiki page. C4 and draw io used. Mapped scopes from C1 to C3.
+- **Backend** - 3 APIs, metals, currencies, combine the two, hosted on Azure
+- **Frontend** - UI client for APIs, hosted on Azure
+- **Database** - currencies, localhost only, not deployed to production (only fallback data used)
+- **Diagrams** - C4 model and draw.io
+- **ADR** - Highlights some important decisions and concepts made in solution
